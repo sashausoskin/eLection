@@ -15,19 +15,19 @@ import { useNavigate } from 'react-router'
 import { generateResultsSpreadsheet } from '../../util/spreadsheetTools'
 
 const CreateElectionForm = ({onSubmitForm, onEndElectionClick, skipStatusCheck} : 
-{
+	{
 	/**
      * If provided, this will be called when the user submits the election creation form instead of the default function. Right now only used for unit tests.
      */
-	onSubmitForm?: ((values: ElectionInfo) => undefined),
-	/**
+		onSubmitForm?: ((values: ElectionInfo) => undefined),
+		/**
      * If provided, this will be called when the user requests to end the election instead of the default function. Right now only used for unit tests.
      */
-	onEndElectionClick?: () => void,
-	/**
+		onEndElectionClick?: () => void,
+		/**
      * Whether the election status check should be skipped in the beginning and just assume that there are no active elections. Used for unit tests.
      */
-	skipStatusCheck?: boolean}) => {
+		skipStatusCheck?: boolean}) => {
 
 	const [electionType, setElectionType] = useState<ElectionType>('FPTP')
 	const [isElectionActive, setIsElectionActive] = useState<boolean>(false)

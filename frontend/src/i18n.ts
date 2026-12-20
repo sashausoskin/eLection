@@ -9,7 +9,7 @@ i18n
 	.use(LanguageDetector)
 	.use(initReactI18next)
 	.init({
-		debug: process.env.NODE_ENV === 'dev',
+		debug: process.env.NODE_ENV === 'development',
 		fallbackLng: ['en', 'fi'],
 		returnNull: false,
 		ns: ['custom', 'translation'],
