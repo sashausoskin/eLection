@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories: ["frontend", "backend"]
+    schedule:
+      interval: "weekly"
