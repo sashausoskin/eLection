@@ -35,7 +35,7 @@
 		"@dnd-kit/modifiers": "^9.0.0",
 		"@dnd-kit/sortable": "^10.0.0",
 		"@react-spring/web": "^10.0.3",
-		"axios": "^1.7.2",
+		"axios": "^1.23.0",
 		"dotenv": "^18.0.0",
 		"exceljs": "^4.4.0",
 		"file-saver": "^2.0.5",
