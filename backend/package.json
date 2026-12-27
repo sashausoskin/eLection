@@ -42,7 +42,7 @@
     "@types/jest": "^30.0.0",
     "@types/jsrsasign": "^10.5.14",
     "@types/supertest": "^7.2.0",
-    "@typescript-eslint/eslint-plugin": "^8.39.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.39.0",
     "cross-env": "^10.0.0",
     "eslint": "^10.1.0",
