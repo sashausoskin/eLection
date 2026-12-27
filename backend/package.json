@@ -43,7 +43,7 @@
     "@types/jsrsasign": "^10.5.14",
     "@types/supertest": "^7.2.0",
     "@typescript-eslint/eslint-plugin": "^8.39.0",
-    "@typescript-eslint/parser": "^8.39.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "cross-env": "^10.0.0",
     "eslint": "^10.1.0",
     "globals": "^17.4.0",
