@@ -73,7 +73,7 @@
 		"@types/react": "^19.2.7",
 		"@types/react-dom": "^19.2.3",
 		"@typescript-eslint/eslint-plugin": "^8.1.0",
-		"@typescript-eslint/parser": "^8.1.0",
+		"@typescript-eslint/parser": "^8.77.0",
 		"@vitejs/plugin-react": "^6.0.1",
 		"cross-env": "^10.0.0",
 		"cypress": "^16.1.0",
